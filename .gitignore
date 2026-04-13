@@ -1,2 +1,8 @@
-/build/
+# Qt Creator generated files
+*.pro.user
+*.pro.user.*
 
+# Build directories
+build-*/
+debug/
+release/
